@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="fondo_pedido">#FFFFFF</color>
+    <color name="texto_oscuro">#333333</color>
+    <color name="boton_primario">#003366</color>
+ <!-- Azul marino -->
+    <color name="custom_red">#D32F2F</color>
+ <!-- Rojo suave -->
+
+</resources>
